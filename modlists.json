@@ -24,7 +24,12 @@
       "machineURL": "GateToSovnGoon",
       "discordURL": "",
       "websiteURL": "",
-      "nexusCollection": null
+      "nexusCollection": {
+        "collectionId": "563952",
+        "slug": "daeumd",
+        "domainName": "skyrimspecialedition",
+        "lastRevisionNumber": 1
+      }
     },
     "download_metadata": {
       "Hash": "e/GGEhW+jdY=",
