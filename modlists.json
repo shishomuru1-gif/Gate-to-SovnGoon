@@ -20,7 +20,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/shishomuru1-gif/Gate-to-SovnGoon/main/GTS%20Thumbnail%201920x1080.webp",
       "readme": "https://github.com/shishomuru1-gif/Gate-to-SovnGoon#readme",
-      "download": "https://authored-files.wabbajack.org/Gate to SovnGoon.wabbajack_c30aad0b-b182-4167-8cf0-b3a696d3d8da",
+      "download": "https://authored-files.wabbajack.org/Gate to SovnGoon.wabbajack_f31359f4-a36a-4228-9d83-52424fc084e0",
       "machineURL": "GateToSovnGoon",
       "discordURL": "",
       "websiteURL": "",
@@ -32,17 +32,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "e/GGEhW+jdY=",
-      "Size": 51318445,
-      "NumberOfArchives": 3717,
-      "SizeOfArchives": 157371890059,
-      "NumberOfInstalledFiles": 789781,
-      "SizeOfInstalledFiles": 295290674810,
-      "TotalSize": 452662564869
+      "Hash": "CNqbwXE+xfc=",
+      "Size": 43867676,
+      "NumberOfArchives": 3730,
+      "SizeOfArchives": 157811466753,
+      "NumberOfInstalledFiles": 788967,
+      "SizeOfInstalledFiles": 296737675837,
+      "TotalSize": 454549142590
     },
-    "version": "1.4.0",
+    "version": "1.5.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T22:55:02.0626491Z",
+    "dateUpdated": "2026-12-24T20:17:08.5626036Z",
     "repositoryName": ""
   }
 ]
